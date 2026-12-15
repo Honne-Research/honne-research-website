@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=block");
+*{box-sizing:border-box;margin:0}
+html{--gold:#9c7339;background:#e6dccf;color:#26324d;scrollbar-gutter:stable;scroll-behavior:smooth;scroll-padding-top:1rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
+header>a{font-weight:600}
+body{font:clamp(1rem,.9rem + .4vw,1.15rem)/1.6 Newsreader,Georgia,serif;max-width:48rem;min-height:100dvh;margin:auto;padding:0 clamp(1rem,5vw,3rem);display:flex;flex-direction:column}
+header,nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem clamp(.75rem,3vw,2rem)}
+header{view-transition-name:header;padding-block:1.5rem .5rem}
+header::after{content:"";flex-basis:100%;aspect-ratio:20;background:url("../images/divider.webp") center/35% no-repeat,linear-gradient(to right,transparent,var(--gold) 12% 30%,transparent 32% 68%,var(--gold) 70% 88%,transparent) center/100% 2px no-repeat}
+a{color:inherit;text-decoration:none}
+a:hover,a:focus-visible,[aria-current]{text-decoration:underline;text-underline-offset:.25em}
+[aria-current]{text-decoration-color:var(--gold);text-decoration-thickness:2px}
+.prose>h2:first-child+p+p::first-letter{float:left;font-size:3em;line-height:1;padding-inline:.13em;margin-right:.2em;color:transparent;background:url("../images/initial-h.webp") center/contain no-repeat}
+#menu{display:none;appearance:none;font:inherit;cursor:pointer;padding-inline:.75rem;margin-inline:-.75rem}
+#menu::before{content:"☰"}
+@media(max-width:28rem){#menu{display:block}nav{display:none;width:100%}small{width:100%}:checked+nav{display:flex}}
+main{flex:1;display:grid;gap:2rem;align-content:start;padding-block:.5rem clamp(1.5rem,4vw,3rem)}
+h2{font-weight:600;font-size:1.2em;line-height:1.2}
+.prose>h2{position:absolute;clip-path:inset(50%)}
+section,article{display:grid;align-content:start}
+section{gap:.5rem}
+article{gap:1rem}
+.prose>p{text-align:justify;hyphens:auto}
+section ul{list-style:none;padding:0}
+section ul,section li{border:solid color-mix(in srgb,currentColor 20%,transparent);border-width:1px 0 0}
+section li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 1rem;padding-block:.6rem;border-width:0 0 1px}
+section li a{font-size:1.1em}
+small{opacity:.75}
+summary{cursor:pointer}
+details{font-size:.9rem}
+footer{padding-block:1.5rem;font-size:.875rem}
