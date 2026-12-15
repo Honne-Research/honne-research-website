@@ -16,11 +16,12 @@ a:hover,a:focus-visible,[aria-current]{text-decoration:underline;text-underline-
 #menu::before{content:"☰"}
 @media(max-width:28rem){#menu{display:block}nav{display:none;width:100%}small{width:100%}:checked+nav{display:flex}}
 main{flex:1;display:grid;gap:2rem;align-content:start;padding-block:.5rem clamp(1.5rem,4vw,3rem)}
-h2{font-weight:600;font-size:1.2em;line-height:1.2}
+h1,h2{font-weight:600;font-size:1.2em;line-height:1.2}
 .prose>h2{position:absolute;clip-path:inset(50%)}
 section,article{display:grid;align-content:start}
 section{gap:.5rem}
 article{gap:1rem}
+pre{overflow-x:auto}
 .prose>p{text-align:justify;hyphens:auto}
 section ul{list-style:none;padding:0}
 section ul,section li{border:solid color-mix(in srgb,currentColor 20%,transparent);border-width:1px 0 0}
@@ -29,4 +30,5 @@ section li a{font-size:1.1em}
 small{opacity:.75}
 summary{cursor:pointer}
 details{font-size:.9rem}
+img{max-width:100%;height:auto}
 footer{padding-block:1.5rem;font-size:.875rem}
