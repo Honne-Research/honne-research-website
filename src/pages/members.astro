@@ -1,0 +1,34 @@
+---
+import Base from '../layouts/Base.astro';
+
+const lab = { '@id': 'https://honneresearch.com/#organization' };
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ResearchOrganization',
+  '@id': 'https://honneresearch.com/#organization',
+  name: 'Honne Research',
+  url: 'https://honneresearch.com/',
+  founder: [
+    {
+      '@type': 'Person',
+      name: 'Matteo Leonesi',
+      jobTitle: 'Founder',
+      worksFor: lab,
+      sameAs: 'https://www.linkedin.com/in/matteo-leonesi/',
+    },
+    {
+      '@type': 'Person',
+      name: 'Francesco Belardinelli',
+      jobTitle: 'Co-founder',
+      worksFor: lab,
+      affiliation: { '@type': 'CollegeOrUniversity', name: 'Imperial College London' },
+      sameAs: 'https://www.linkedin.com/in/francesco-belardinelli-137a0453/',
+    },
+  ],
+  funder: { '@type': 'Organization', name: 'Lightcone Commons', url: 'https://www.lightconecommons.com/' },
+};
+---
+<Base title="Members" description="The people behind Honne Research, an independent AI safety lab, and the organisations that support it." jsonLd={jsonLd}>
+<section><h1>Members</h1><ul><li><a href="https://www.linkedin.com/in/matteo-leonesi/">Matteo Leonesi</a><small>Founder</small></li><li><a href="https://www.linkedin.com/in/francesco-belardinelli-137a0453/">Francesco Belardinelli</a><small>Co-founder, Imperial College London</small></li></ul></section>
+<section><h2>Supported by</h2><ul><li><a href="https://www.lightconecommons.com/">Lightcone Commons</a></li></ul></section>
+</Base>

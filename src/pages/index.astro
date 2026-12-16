@@ -1,18 +1,28 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Honne Research</title>
-<link rel="icon" href="images/favicon.png">
-<link rel="apple-touch-icon" href="images/favicon.png">
-<link rel="stylesheet" href="css/style.css">
-<script type="speculationrules">{"prerender":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
-</head>
-<body>
-<header><a href="/">Honne Research</a><input type="checkbox" id="menu" aria-label="Menu"><nav><a href="/" aria-current="page">Manifesto</a><a href="/members">Members</a><a href="/contact">Contact</a></nav></header>
-<main>
-<article class="prose"><h2>Manifesto</h2>
+---
+import Base from '../layouts/Base.astro';
+
+const description = 'Honne Research is an independent lab that detects hidden favouritism in AI models and works on removing it.';
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ResearchOrganization',
+    '@id': 'https://honneresearch.com/#organization',
+    name: 'Honne Research',
+    url: 'https://honneresearch.com/',
+    logo: 'https://honneresearch.com/images/favicon.png',
+    description,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'Honne Research',
+    url: 'https://honneresearch.com/',
+    publisher: { '@id': 'https://honneresearch.com/#organization' },
+  },
+];
+---
+<Base description={description} jsonLd={jsonLd}>
+<article class="prose manifesto"><h1>Manifesto</h1>
 <p><em>What if the AI most likely to hand humanity's future to a few people (or to no one at all) is the one that passes every safety test?</em></p>
 <p>Honne Research is an independent lab. We detect hidden favouritism in AI models and work on removing it. By hidden favouritism we mean that a model judges the same case differently depending on who is involved. This can be built in on purpose or happen by accident, and the model could also hide it. No AI is likely to be completely neutral today, so we aim at developing AI models that are aware of and disclose their own biases, with independent verification. The ultimate ambition is AI in which honesty about one’s own biases is guaranteed by design. We want such an AI to stay neutral and to remain something people can check and correct, even when it believes nobody is evaluating it.</p>
 <p>We measure a model’s favouritism in its different forms, for example towards its creator (corporate loyalty), a sponsor (conflicts of interest), a country (geopolitical biases), its own outputs (self-preference) or an actor it was deliberately trained to serve (secret loyalty), and how much this favouritism changes when the model believes nobody is evaluating it (evaluation awareness and alignment faking). We also ask if a passed test can be trusted, and beyond measuring from the outside we work on the cause, starting with bias shielding built into RL training. We publish the results for every model we test. A developer can also ask us to run the same tests before releasing a model, and so can a public body before buying one.</p>
@@ -46,8 +56,5 @@
 <li id="r23">California Legislature (2025). Senate Bill 53, Transparency in Frontier Artificial Intelligence Act. Chapter 138, Statutes of 2025. <a href="https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53">leginfo.legislature.ca.gov</a>.</li>
 </ol></details>
 </article>
-<script>document.querySelectorAll(".prose>p a").forEach(a=>a.onclick=()=>document.querySelector("details").open=true)</script>
-</main>
-<footer>© Honne Research</footer>
-</body>
-</html>
+<script is:inline>document.querySelectorAll(".prose>p a").forEach(a=>a.onclick=()=>document.querySelector("details").open=true)</script>
+</Base>
