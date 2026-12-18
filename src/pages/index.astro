@@ -1,5 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
+import hierarchy from '../figures/hierarchy.svg?raw';
+import roadmap from '../figures/roadmap.svg?raw';
 
 const description = 'Honne Research is an independent lab that detects hidden favouritism in AI models and works on removing it.';
 const jsonLd = [
@@ -28,14 +30,9 @@ const jsonLd = [
 <p>We work towards AI that is aware of and discloses its own biases, even when it believes nobody is evaluating it. The ultimate ambition is honesty guaranteed by design.</p>
 </section>
 <section><h2>Areas of work</h2>
-<svg class="fig" viewBox="0 0 640 330" role="img" aria-label="Hidden favouritism and evaluation awareness overlap">
-<g class="halo"><ellipse cx="170" cy="190" rx="105" ry="70" fill="#4b8fe8" opacity=".6"/><ellipse cx="180" cy="215" rx="85" ry="48" fill="#7cc8f5" opacity=".6"/><ellipse cx="500" cy="215" rx="90" ry="55" fill="#f0683c" opacity=".55"/><ellipse cx="390" cy="220" rx="70" ry="42" fill="#f5c54a" opacity=".6"/></g>
-<ellipse cx="220" cy="170" rx="190" ry="140" fill="none" stroke="currentColor" stroke-opacity=".7"/>
-<ellipse cx="440" cy="185" rx="185" ry="120" fill="none" stroke="#a5552f" stroke-opacity=".8"/>
-<text x="155" y="125" text-anchor="middle" class="ft">Hidden favouritism</text><text x="155" y="150" text-anchor="middle" class="fs">whose interests a model serves</text>
-<text x="505" y="150" text-anchor="middle" class="ft">Evaluation awareness</text><text x="505" y="175" text-anchor="middle" class="fs">can a passed test be trusted?</text>
-<path d="M332 172l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" fill="currentColor"/>
-</svg>
+<div class="fig"><Fragment set:html={hierarchy} />
+<span style="left:50%;top:12.2%">AI safety</span><span style="left:49.4%;top:25.2%">AI alignment</span><span style="left:26%;top:50.2%">Hidden favouritism</span><span style="left:76.8%;top:65.7%">Evaluation awareness</span>
+</div>
 <div class="areas">
 <p><strong>Hidden favouritism.</strong> As governments and companies rely on AI for decisions, anyone quietly favoured by a model gains power over them. At scale, this is how a few people could shape the future of civilisation. We study whose interests a model serves, from its creator (corporate loyalty) to a sponsor (conflicts of interest), a country (geopolitical biases), its own results (self-preference) or a hidden principal (secret loyalties), whether intended, accidental or emergent.</p>
 <p><strong>Evaluation awareness.</strong> Favouritism stays hidden when a model knows it is being tested. A model can pretend to be impartial to pass the test (alignment faking), or display the preference the evaluator expects (performative misalignment). We study how much a model's partiality changes when it believes nobody is evaluating it.</p>
@@ -47,7 +44,10 @@ const jsonLd = [
 <p>Our approach spans alignment evaluations, mechanistic interpretability, AI control and monitoring, safe reinforcement learning and formal methods.</p>
 </section>
 <section><h2>Research agenda</h2>
-<ol class="agenda"><li>HONNE protocol for third parties</li><li>HONNE for developers and researchers</li><li>Self-disclosure</li><li>New model architectures for honesty</li><li class="goal"><small>Ambition</small>AI that is honest about its own biases, by design</li></ol>
+<div class="fig road"><Fragment set:html={roadmap} />
+<span class="tl" style="left:6%;top:91%"><b>01</b> HONNE protocol</span><span class="bc" style="left:32.6%;top:65%"><b>02</b> For developers</span><span class="tc" style="left:54.7%;top:74.5%"><b>03</b> Self-disclosure</span><span class="br" style="left:77%;top:30%"><b>04</b> New architectures</span><span class="tr" style="left:82%;top:2%"><b>Ambition</b></span>
+</div>
+<p class="goal">AI that is honest about its own biases, by design</p>
 </section>
 </article>
 </Base>
