@@ -23,7 +23,6 @@ header{align-items:center}
 .home section{gap:1rem}
 .home p{text-align:justify;hyphens:auto;hyphenate-limit-chars:6 3 3;text-wrap:pretty}
 .home .lead{font-size:1.25em;line-height:1.4;hyphens:manual}
-.home .bridge{max-width:31em;margin-inline:auto;font-size:1.13em;line-height:1.45;text-align:center;text-wrap:balance;hyphens:manual}
 .home .k{font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:13px}
 .hierarchy,.roadmap{margin-block:.75rem}
 .hierarchy svg{display:block;margin:auto;width:calc(100% * 432 / 672);overflow:visible}
