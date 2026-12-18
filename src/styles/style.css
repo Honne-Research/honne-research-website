@@ -25,21 +25,14 @@ header{align-items:center}
 .fig{position:relative;margin-block:.5rem}
 .fig svg{display:block;width:100%;height:auto}
 .fig span{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font-size:clamp(.62rem,1.9vw,.8rem);font-weight:600;letter-spacing:.09em;text-transform:uppercase;line-height:1.2;text-shadow:0 0 .3em #faf7f2,0 0 .3em #faf7f2,0 0 .5em #faf7f2}
-.road span{font-weight:400;letter-spacing:.04em}
-.road b{display:block;font-weight:600;letter-spacing:.09em}
-.road .tl{transform:none}.road .tc{transform:translateX(-50%)}.road .tr{transform:translateX(-100%)}.road .bc{transform:translate(-50%,-100%)}.road .br{transform:translate(-100%,-100%)}
-.goal{font-size:1.25em;line-height:1.3;text-align:right}
+.fig small{display:block;opacity:1;font-size:.95em;font-weight:400;letter-spacing:.03em;text-transform:none;text-align:center}
+.ascii{font:clamp(.7rem,2.7vw,1rem)/1.35 ui-monospace,Menlo,Consolas,monospace;overflow:visible}
+.ascii b{color:#5f80bd}
+.ascii i{font-style:normal;color:#b3c3e3}
+.goal{font-size:1.25em;line-height:1.3}
 .areas{display:grid;gap:1.25rem 2.5rem}
 @media(min-width:40rem){.areas{grid-template-columns:1fr 1fr}}
 .areas strong{display:block;font-size:1.1em;margin-bottom:.25rem}
-.steps{list-style:none;padding:0}
-.steps li{display:block;border:0}
-.steps{display:flex;justify-content:space-between;position:relative;margin-block:.25rem;font-style:italic}
-.steps::before{content:"";position:absolute;inset:.45em 0 auto;border-top:1px solid;opacity:.35}
-.steps li{position:relative;padding-block:1.4em 0}
-.steps li::before{content:"";position:absolute;top:.1em;left:0;width:.7em;height:.7em;border-radius:50%;background:currentColor;box-shadow:0 0 1.2em .6em rgb(95 128 189/.4)}
-.steps li:nth-child(2){text-align:center}.steps li:nth-child(2)::before{left:calc(50% - .35em);box-shadow:0 0 1.2em .6em rgb(236 207 124/.6)}
-.steps li:last-child{text-align:right}.steps li:last-child::before{left:auto;right:0;box-shadow:0 0 1.2em .6em rgb(52 80 143/.35)}
 section,article{display:grid;align-content:start}
 section{gap:.5rem}
 article{gap:1rem}

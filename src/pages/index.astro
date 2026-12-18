@@ -1,7 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
 import hierarchy from '../figures/hierarchy.svg?raw';
-import roadmap from '../figures/roadmap.svg?raw';
 
 const description = 'Honne Research is an independent lab that detects hidden favouritism in AI models and works on removing it.';
 const jsonLd = [
@@ -31,7 +30,7 @@ const jsonLd = [
 </section>
 <section><h2>Areas of work</h2>
 <div class="fig"><Fragment set:html={hierarchy} />
-<span style="left:50%;top:12.2%">AI safety</span><span style="left:49.4%;top:25.2%">AI alignment</span><span style="left:26%;top:50.2%">Hidden favouritism</span><span style="left:76.8%;top:65.7%">Evaluation awareness</span>
+<span style="left:50%;top:12.2%">AI safety</span><span style="left:49.4%;top:25.2%">AI alignment</span><span style="left:26%;top:50.2%">Model cognition<small>hidden favouritism</small></span><span style="left:76.8%;top:65.7%">Model awareness<small>evaluation awareness</small></span>
 </div>
 <div class="areas">
 <p><strong>Hidden favouritism.</strong> As governments and companies rely on AI for decisions, anyone quietly favoured by a model gains power over them. At scale, this is how a few people could shape the future of civilisation. We study whose interests a model serves, from its creator (corporate loyalty) to a sponsor (conflicts of interest), a country (geopolitical biases), its own results (self-preference) or a hidden principal (secret loyalties), whether intended, accidental or emergent.</p>
@@ -40,13 +39,21 @@ const jsonLd = [
 </section>
 <section><h2>Approach</h2>
 <p>Our research asks whose interests a model claims to serve, whose it actually serves, and why the two differ, following what a model notices, what it infers and how it acts.</p>
-<ol class="steps"><li>notices</li><li>infers</li><li>acts</li></ol>
 <p>Our approach spans alignment evaluations, mechanistic interpretability, AI control and monitoring, safe reinforcement learning and formal methods.</p>
 </section>
 <section><h2>Research agenda</h2>
-<div class="fig road"><Fragment set:html={roadmap} />
-<span class="tl" style="left:6%;top:91%"><b>01</b> HONNE protocol</span><span class="bc" style="left:32.6%;top:65%"><b>02</b> For developers</span><span class="tc" style="left:54.7%;top:74.5%"><b>03</b> Self-disclosure</span><span class="br" style="left:77%;top:30%"><b>04</b> New architectures</span><span class="tr" style="left:82%;top:2%"><b>Ambition</b></span>
-</div>
+<pre class="ascii" aria-label="Roadmap: HONNE protocol, for developers, self-disclosure, new architectures, then the ambition">
+01 <b>o-----+</b>
+         <b>|</b>  HONNE protocol
+02       <b>o-----+</b>
+               <b>|</b>  For developers
+03             <b>o-----+</b>
+                     <b>|</b>  Self-disclosure
+04                   <b>o-----+</b>
+                           <b>|</b>  New architectures
+                           <b>v</b>
+<i>:::::::::::::::::::::::::::</i><b>*</b><i>::::::::::::::::::</i>
+AMBITION</pre>
 <p class="goal">AI that is honest about its own biases, by design</p>
 </section>
 </article>
