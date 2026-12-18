@@ -59,7 +59,6 @@ header{align-items:center}
   .roadmap span{font-size:1rem;text-wrap:balance}
   .roadmap br{display:none}
 }
-.areas strong{display:block;font-size:1.1em;margin-bottom:.25rem}
 section,article{display:grid;align-content:start}
 section{gap:.5rem}
 article{gap:1rem}
