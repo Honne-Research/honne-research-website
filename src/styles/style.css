@@ -15,7 +15,7 @@ nav [aria-current]{text-decoration:none;background:url("/images/brush.svg") bott
 @media(max-width:28rem){#menu{display:block}nav{display:none;width:100%}small{width:100%}:checked~nav{display:flex}}
 main{flex:1;display:grid;gap:2rem;align-content:start;padding-block:.5rem clamp(1.5rem,4vw,3rem)}
 h1,h2{font-weight:600;font-size:1.2em;line-height:1.2}
-.manifesto>h1,.home>h1{position:absolute;clip-path:inset(50%)}
+.home>h1{position:absolute;clip-path:inset(50%)}
 .brand{display:flex;align-items:center;gap:.6em}
 .brand img{height:2.4em;width:auto}
 .prose>.lead{font-size:1.25em;line-height:1.4;text-align:left;hyphens:manual}
