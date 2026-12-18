@@ -1,6 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=block");
 *{box-sizing:border-box;margin:0}
-html{min-height:100%;background:url("/images/grain.svg"),radial-gradient(max(36vw,15rem) max(36vw,15rem) at 100% 6%,rgb(90 130 200 / 0.4),transparent 70%) fixed no-repeat,radial-gradient(max(22vw,9rem) max(22vw,9rem) at 84% 24%,rgb(255 205 160 / 0.6),transparent 70%) fixed no-repeat,radial-gradient(max(44vw,18rem) max(34vw,14rem) at 2% 102%,rgb(70 105 180 / 0.38),transparent 70%) fixed no-repeat,radial-gradient(max(30vw,13rem) max(30vw,13rem) at 20% 84%,rgb(170 200 235 / 0.5),transparent 70%) fixed no-repeat,#faf7f2;color:#26324d;scrollbar-gutter:stable;scroll-behavior:smooth;scroll-padding-top:1rem}
+html{min-height:100%;background:url("/images/grain.svg"),radial-gradient(max(36vw,15rem) max(36vw,15rem) at 100% 6%,rgb(120 160 225 / 0.3),transparent 70%) fixed no-repeat,radial-gradient(max(22vw,9rem) max(22vw,9rem) at 84% 24%,rgb(255 214 175 / 0.55),transparent 70%) fixed no-repeat,radial-gradient(max(44vw,18rem) max(34vw,14rem) at 2% 102%,rgb(110 150 220 / 0.28),transparent 70%) fixed no-repeat,radial-gradient(max(30vw,13rem) max(30vw,13rem) at 20% 84%,rgb(185 212 242 / 0.45),transparent 70%) fixed no-repeat,#fffdfa;color:#26324d;scrollbar-gutter:stable;scroll-behavior:smooth;scroll-padding-top:1rem}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
 header>a{font-weight:600}
