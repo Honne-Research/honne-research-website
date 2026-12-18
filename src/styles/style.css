@@ -24,11 +24,15 @@ header{align-items:center}
 .home section{gap:1rem}
 .fig{position:relative;margin-block:.5rem}
 .fig svg{display:block;width:100%;height:auto}
-.fig span{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font-size:clamp(.62rem,1.9vw,.8rem);font-weight:600;letter-spacing:.09em;text-transform:uppercase;line-height:1.2;text-shadow:0 0 .3em #faf7f2,0 0 .3em #faf7f2,0 0 .5em #faf7f2}
-.fig small{display:block;opacity:1;font-size:.95em;font-weight:400;letter-spacing:.03em;text-transform:none;text-align:center}
-.ascii{font:clamp(.7rem,2.7vw,1rem)/1.35 ui-monospace,Menlo,Consolas,monospace;overflow:visible}
-.ascii b{color:#5f80bd}
-.ascii i{font-style:normal;color:#b3c3e3}
+.fig .m{display:none}
+@media(max-width:36rem){.fig .d{display:none}.fig .m{display:block}}
+.fig text{fill:currentColor;font-family:inherit}
+.fig .k{font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.fig .it{font-style:italic}
+.fig line{stroke:#8fa6d4;stroke-dasharray:1 4;stroke-linecap:round}
+.home p{text-align:justify;hyphens:auto}
+.home .lead{text-align:left;hyphens:manual}
+.home .goal{text-align:center}
 .goal{font-size:1.25em;line-height:1.3}
 .areas{display:grid;gap:1.25rem 2.5rem}
 @media(min-width:40rem){.areas{grid-template-columns:1fr 1fr}}
