@@ -15,25 +15,51 @@ nav [aria-current]{text-decoration:none;background:url("/images/brush.svg") bott
 @media(max-width:28rem){#menu{display:block}nav{display:none;width:100%}small{width:100%}:checked~nav{display:flex}}
 main{flex:1;display:grid;gap:2rem;align-content:start;padding-block:.5rem clamp(1.5rem,4vw,3rem)}
 h1,h2{font-weight:600;font-size:1.2em;line-height:1.2}
-.home>h1{position:absolute;clip-path:inset(50%)}
+.home>h1,.sr-only{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 .brand{display:flex;align-items:center;gap:.6em}
 .brand img{height:2.4em;width:auto}
 .lead{font-size:1.25em;line-height:1.4;text-align:left;hyphens:manual}
 header{align-items:center}
 .home{gap:clamp(2rem,5vw,3rem)}
 .home section{gap:1rem}
-.fig{position:relative;margin-block:.5rem}
-.fig svg{display:block;width:100%;height:auto}
-.fig .m{display:none}
-@media(max-width:36rem){.fig .d{display:none}.fig .m{display:block}}
-.fig text{fill:currentColor;font-family:inherit}
-.fig .k{font-weight:600;letter-spacing:.12em;text-transform:uppercase}
-.fig .it{font-style:italic}
-.fig line{stroke:#8fa6d4;stroke-dasharray:1 4;stroke-linecap:round}
-.home p{text-align:justify;hyphens:auto}
-.home .lead{text-align:left;hyphens:manual}
-.areas{display:grid;gap:1.25rem 2.5rem}
-@media(min-width:40rem){.areas{grid-template-columns:1fr 1fr}}
+.home p{text-wrap:pretty}
+.home .lead{text-wrap:balance}
+.home .k{font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:13px}
+.hierarchy,.roadmap{margin-block:.75rem}
+.hierarchy svg{display:block;margin:auto;width:calc(100% * 432 / 672);overflow:visible}
+.hierarchy figcaption,.areas{display:grid;gap:1.25rem 2.5rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+.hierarchy figcaption{margin-top:1.25rem;text-align:center;font-size:.95rem;line-height:1.55}
+.hierarchy em,.hierarchy strong{display:block}
+.hierarchy ul,.roadmap{list-style:none;padding:0}
+.hierarchy ul{margin-top:.75rem;padding-top:.5rem}
+.roadmap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));text-align:center}
+.home li{display:block;border:0;padding:0}
+.roadmap li{position:relative}
+.roadmap svg{width:96px;display:block;margin:auto}
+.roadmap li:not(:last-child)::after{content:"";position:absolute;top:46px;left:calc(50% + 44px);width:calc(100% - 88px);height:4px;background:radial-gradient(circle,#8fa6d4 1.3px,transparent 1.6px) center/7px 4px space no-repeat}
+.roadmap strong{display:block;margin:.5rem 0 .25rem}
+.roadmap span{display:block;font-size:.875rem;line-height:1.35}
+@media(min-width:40rem){
+  .hierarchy ul{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  .roadmap span{width:max-content;position:relative;left:50%;transform:translateX(-50%)}
+}
+@media(width < 40rem){
+  .hierarchy svg{width:min(100%,432px)}
+  .hierarchy .labels{display:none}
+  .hierarchy svg .k{font-size:14px}
+  .hierarchy figcaption{gap:0 .75rem;font-size:clamp(.8rem,3.55vw,.95rem);margin-top:.75rem}
+  .hierarchy figcaption div{display:grid;grid-template-rows:subgrid;grid-row:span 7}
+  .hierarchy ul{display:grid;grid-template-rows:subgrid;grid-row:span 5;align-items:center}
+  .hierarchy figcaption .k{font-size:clamp(.68rem,3vw,.8125rem);letter-spacing:.065em}
+  .areas{grid-template-columns:1fr}
+  .roadmap{grid-template-columns:1fr;gap:1rem;text-align:left;width:fit-content;margin-inline:auto}
+  .roadmap li{display:grid;grid-template-columns:68px 1fr;gap:1.25rem;align-items:center}
+  .roadmap svg{width:68px}
+  .roadmap li:not(:last-child)::after{left:32px;top:calc(50% + 31px);width:4px;height:calc(100% + 1rem - 62px);background-size:4px 7px;background-repeat:no-repeat space}
+  .roadmap strong{margin:0 0 .2rem}
+  .roadmap span{font-size:1rem;text-wrap:balance}
+  .roadmap br{display:none}
+}
 .areas strong{display:block;font-size:1.1em;margin-bottom:.25rem}
 section,article{display:grid;align-content:start}
 section{gap:.5rem}

@@ -1,0 +1,22 @@
+---
+import DotGrid from './DotGrid.astro';
+
+const steps = [
+  ['Measure', 'tools for governments', 'and third parties', 8.5],
+  ['Equip', 'tools for', 'developers', 6.5],
+  ['Disclose', 'models report', 'their biases', 5.5],
+  ['Redesign', 'new', 'architectures', 4.5],
+  ['Guarantee', 'honesty', 'by design', 4],
+];
+---
+<ol class="roadmap">
+  {steps.map(([name, first, second, spacing], i) => (
+    <li>
+      <svg viewBox="-48 -48 96 96" fill="none" aria-hidden="true">
+        <DotGrid radius={30} spacing={spacing} stroke={i === steps.length - 1 ? '#34508f' : '#5278ba'} stroke-width="3"/>
+        {i === steps.length - 1 && <circle r="39" stroke="#e9bd50" stroke-width="3.5" pathLength="40" stroke-dasharray=".5 .5" stroke-dashoffset=".25"/>}
+      </svg>
+      <div><strong class="k">{name}</strong><span>{first} <br/>{second}</span></div>
+    </li>
+  ))}
+</ol>

@@ -1,0 +1,10 @@
+---
+const { radius, spacing, half = false, ...attributes } = Astro.props;
+const edge = Math.floor(radius / spacing) * spacing;
+let columns = '';
+for (let x = half ? spacing : -edge; x <= edge; x += spacing) {
+  const y = Math.floor(Math.sqrt(radius ** 2 - x ** 2) / spacing) * spacing;
+  columns += `M${x} -${y}V${y + 1}`;
+}
+---
+<path d={columns} stroke-linecap="square" stroke-dasharray={`0 ${spacing}`} {...attributes}/>

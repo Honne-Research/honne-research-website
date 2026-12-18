@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
-import hierarchy from '../figures/hierarchy.svg?raw';
-import roadmap from '../figures/roadmap.svg?raw';
+import Hierarchy from '../figures/Hierarchy.astro';
+import Roadmap from '../figures/Roadmap.astro';
 
 const description = 'Honne Research is an independent lab that detects hidden favouritism in AI models and works on removing it.';
 const jsonLd = [
@@ -30,7 +30,7 @@ const jsonLd = [
 <p>We work towards AI that is aware of and discloses its own biases, even when it believes nobody is evaluating it. The ultimate ambition is honesty guaranteed by design.</p>
 </section>
 <section><h2>Areas of work</h2>
-<div class="fig" role="img" aria-label="Within AI safety and AI alignment, two overlapping areas: model cognition (hidden favouritism: corporate loyalty, conflicts of interest, geopolitical biases, self-preference, secret loyalties and more) and model awareness (evaluation awareness: alignment faking, performative misalignment, sandbagging, unrealistic tests, ageing benchmarks and more)"><Fragment set:html={hierarchy} /></div>
+<Hierarchy />
 <div class="areas">
 <p><strong>Hidden favouritism.</strong> As governments and companies rely on AI for decisions, anyone quietly favoured by a model gains power over them. At scale, this is how a few people could shape the future of civilisation. We study whose interests a model serves, from its creator (corporate loyalty) to a sponsor (conflicts of interest), a country (geopolitical biases), its own results (self-preference) or a hidden principal (secret loyalties), whether intended, accidental or emergent.</p>
 <p><strong>Evaluation awareness.</strong> Favouritism stays hidden when a model knows it is being tested. A model can pretend to be impartial to pass the test (alignment faking), or display the preference the evaluator expects (performative misalignment). We study how much a model's partiality changes when it believes nobody is evaluating it.</p>
@@ -39,7 +39,7 @@ const jsonLd = [
 <section><h2>Approach</h2>
 <p>Our research asks whose interests a model claims to serve, whose it actually serves, and why the two differ, following what a model notices, what it infers and how it acts.</p>
 <p>Our approach spans alignment evaluations, mechanistic interpretability, AI control and monitoring, safe reinforcement learning and formal methods.</p>
-<div class="fig" role="img" aria-label="Steps: measure with tools for governments and third parties, equip developers with tools, models disclose their biases, redesign with new architectures, guarantee honesty by design"><Fragment set:html={roadmap} /></div>
+<Roadmap />
 </section>
 </article>
 </Base>

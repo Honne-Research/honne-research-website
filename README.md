@@ -2,7 +2,9 @@
 
 The site is built with [Astro](https://astro.build) and published to https://honneresearch.com by GitHub Actions on every push to `main`.
 
-- `src/pages/index.astro` Manifesto
+- `src/pages/index.astro` Home
+- `src/figures/` Home diagrams. Edit the areas in `Hierarchy.astro` and the steps in `Roadmap.astro`. Both diagrams use `DotGrid.astro` to draw the dots at build time.
+- `src/pages/manifesto.astro` Manifesto
 - `src/pages/members.astro` Members and supporters
 - `src/pages/contact.astro` Contact
 - `src/pages/404.astro` Page not found
