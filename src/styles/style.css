@@ -18,12 +18,11 @@ h1,h2{font-weight:600;font-size:1.2em;line-height:1.2}
 .home>h1,.sr-only{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 .brand{display:flex;align-items:center;gap:.6em}
 .brand img{height:2.4em;width:auto}
-.lead{font-size:1.25em;line-height:1.4;text-align:left;hyphens:manual}
 header{align-items:center}
 .home{gap:clamp(2rem,5vw,3rem)}
 .home section{gap:1rem}
-.home p{text-wrap:pretty}
-.home .lead{text-wrap:balance}
+.home p{text-align:justify;hyphens:auto;hyphenate-limit-chars:6 3 3;text-wrap:pretty}
+.home .lead{font-size:1.25em;line-height:1.4;hyphens:manual}
 .home .k{font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:13px}
 .hierarchy,.roadmap{margin-block:.75rem}
 .hierarchy svg{display:block;margin:auto;width:calc(100% * 432 / 672);overflow:visible}
