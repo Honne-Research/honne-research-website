@@ -8,7 +8,7 @@ const section = '/' + path.split('/')[1];
 const url = new URL(path, Astro.site).href;
 const image = new URL('/images/og.png', Astro.site).href;
 const fullTitle = title ? `${title} · Honne Research` : 'Honne Research';
-const links = [['/', 'Manifesto'], ['/members', 'Members'], ['/contact', 'Contact'], ...(blog ? [['/blog', 'Blog']] : [])];
+const links = [['/manifesto', 'Manifesto'], ['/members', 'Members'], ['/contact', 'Contact'], ...(blog ? [['/blog', 'Blog']] : [])];
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -34,7 +34,7 @@ const links = [['/', 'Manifesto'], ['/members', 'Members'], ['/contact', 'Contac
 {jsonLd && <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)} />}
 </head>
 <body>
-<header><a href="/">Honne Research</a><input type="checkbox" id="menu" aria-label="Menu"><script is:inline>{const m=document.getElementById("menu"),s=()=>{try{m.checked=sessionStorage.menu==="1"}catch{}};s();addEventListener("pageshow",s);document.addEventListener("prerenderingchange",s);m.onchange=()=>{try{sessionStorage.menu=m.checked?"1":""}catch{}}}</script><nav>{links.map(([href, label]) => <a href={href} aria-current={section === href ? 'page' : undefined}>{label}</a>)}</nav></header>
+<header><a href="/" class="brand"><img src="/images/logo.webp" alt="" width="188" height="240">Honne Research</a><input type="checkbox" id="menu" aria-label="Menu"><script is:inline>{const m=document.getElementById("menu"),s=()=>{try{m.checked=sessionStorage.menu==="1"}catch{}};s();addEventListener("pageshow",s);document.addEventListener("prerenderingchange",s);m.onchange=()=>{try{sessionStorage.menu=m.checked?"1":""}catch{}}}</script><nav>{links.map(([href, label]) => <a href={href} aria-current={section === href ? 'page' : undefined}>{label}</a>)}</nav></header>
 <main>
 <slot />
 </main>
