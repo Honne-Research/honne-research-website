@@ -51,3 +51,7 @@ No install needed, everything happens on github.com.
 ## How to turn the Blog on
 
 In `src/site.js` change `blog = false` to `blog = true`. This adds the Blog link to the menu and publishes `/blog` and every post.
+
+## Changes
+
+- The site serves [Newsreader](https://fonts.google.com/specimen/Newsreader) locally so the home page can display its text and diagrams even when Google Fonts is blocked. The regular and italic Latin variable fonts and their [licence](public/fonts/OFL.txt) are in `public/fonts/`.
