@@ -13,7 +13,19 @@ a:hover,a:focus-visible,[aria-current]{text-decoration:underline;text-underline-
 nav [aria-current]{text-decoration:none;background:url("/images/brush.svg") bottom/100% .22em no-repeat;padding:0 .2em .28em;margin:0 -.2em -.28em}
 #menu{display:none;appearance:none;font:inherit;font-size:1.7em;line-height:1;cursor:pointer;padding-inline:.5rem;margin-inline:-.5rem}
 #menu::before{content:"☰"}
-@media(max-width:28rem){#menu{display:block}nav{display:none;width:100%}small{width:100%}:checked~nav{display:flex}}
+@media(max-width:28rem){
+  header{position:relative;z-index:1}
+  #menu{display:block;position:relative;z-index:1}
+  #menu:checked{color:#fffdfa}
+  #menu:checked::before{content:"✕"}
+  nav{position:fixed;inset:0;flex-flow:column;justify-content:center;align-items:flex-start;gap:0;padding-inline:clamp(1.5rem,8vw,3rem);background:#26324d;color:#fffdfa;font-size:1.6em;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+  nav a{padding-block:.55rem}
+  nav [aria-current]{background:none;padding:.55rem 0;margin:0;text-decoration:underline;text-decoration-thickness:1px}
+  :checked~nav{opacity:1;visibility:visible}
+  html:has(#menu:checked){overflow:hidden}
+  small{width:100%}
+}
+@media(prefers-reduced-motion:reduce){nav{transition:none}}
 main{flex:1;display:grid;gap:2rem;align-content:start;padding-block:.5rem clamp(1.5rem,4vw,3rem)}
 h1,h2{font-weight:600;font-size:1.2em;line-height:1.2}
 .home>h1,.sr-only{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
