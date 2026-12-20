@@ -25,21 +25,23 @@ const jsonLd = [
 ---
 <Base description={description} jsonLd={jsonLd}>
 <article class="home"><h1>Honne Research</h1>
-<p class="lead"><em>An AI can get every fact right and still play favourites.</em></p>
 <section><h2>Mission</h2>
-<p>Honne Research is an independent AI safety lab. Our mission is to keep people in control of the decisions they entrust to AI.</p>
-<p>Suppose two companies submit identical bids for a public contract. Would an AI favour the company that built it? Would that change if the AI knew we were testing for bias?</p>
-<p>We develop ways to detect and reduce hidden favouritism. We also measure how often our own tests miss a known bias or raise a false alarm.</p>
+<p>Honne Research is an independent AI safety lab. Our mission is to ensure that people stay in control of the decisions they entrust to AI.</p>
+<p>We pursue two parallel lines of research, one on evaluation awareness and the other on hidden favouritism. Each has its own questions and experiments, though the two sometimes overlap.</p>
+<p>We ask if AI models can tell when they are being evaluated. We study how their behaviour might change depending on who they think is evaluating them and why.</p>
+<p>We study whose interests AI models claim to serve and who actually benefits from their decisions. We investigate the causes of hidden favouritism to find ways to detect and reduce it.</p>
 </section>
 <section><h2>Areas of work</h2>
 <Hierarchy />
 <div class="areas">
 <p><strong>Hidden favouritism.</strong> As governments and companies rely on AI for decisions, anyone quietly favoured by a model gains power over them. At scale, this is how a few people could shape the future of civilisation. We study who or what a model favours (its developer, a sponsor, a country, an undisclosed third party or its own work) and why.</p>
-<p><strong>Evaluation awareness.</strong> A model that recognises a test may behave differently. It can pretend to be impartial to pass the test (alignment faking), or display the preference the evaluator expects (performative misalignment). We study how much a model's partiality changes when it believes nobody is evaluating it.</p>
+<p><strong>Evaluation awareness.</strong> Favouritism stays hidden when a model knows it is being tested. A model can pretend to be impartial to pass the test (alignment faking), or display the preference the evaluator expects (performative misalignment). We study how much a model's partiality changes when it believes nobody is evaluating it.</p>
 </div>
 </section>
 <section><h2>Approach</h2>
-<p>We compare a model’s answers to questions that differ only in who is involved. We then vary how obvious it is that the model is being tested. When we test an intervention, we ask whether it reduces favouritism or simply makes it harder to detect.</p>
+<p>We vary how obvious it is that a model is being tested and check if its behaviour changes.</p>
+<p>To study hidden favouritism, we compare a model’s answers to questions that differ only in who is involved. When we test an intervention, we ask if it reduces favouritism or simply makes it harder to detect.</p>
+<p>We also measure how often our own tests miss a known bias or raise a false alarm.</p>
 <p>Our approach spans alignment evaluations, mechanistic interpretability, AI control and monitoring, safe reinforcement learning and formal methods.</p>
 <Roadmap />
 </section>
