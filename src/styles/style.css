@@ -84,7 +84,8 @@ pre{overflow-x:auto}
 section ul{list-style:none;padding:0}
 section ul,section li{border:solid color-mix(in srgb,currentColor 20%,transparent);border-width:1px 0 0}
 section li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 1rem;padding-block:.6rem;border-width:0 0 1px}
-section li a{font-size:1.1em}
+section li a,section li span{font-size:1.1em}
+section li span a{font-size:1em}
 small{opacity:.75}
 summary{cursor:pointer}
 details{font-size:.9rem}
