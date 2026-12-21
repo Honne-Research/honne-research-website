@@ -1,8 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-85 -85 170 170">
-  <g id="half" fill="none" stroke-linecap="round" stroke-dasharray="0 10">
-    <path stroke="#ee4420" stroke-width="9.4" d="M10 -80H21M10 -70H41M10 -60H51M10 -50H61M10 -40H71M10 -30H71M10 -20H81"/>
-    <path stroke="#fc5a23" stroke-width="8.8" d="M10 -10H81M10 0H81M10 10H81M10 20H81M10 30H71M10 40H71"/>
-    <path stroke="#ff7930" stroke-width="8.2" d="M10 50H61M10 60H51M10 70H41M10 80H21"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-116 -116 232 232">
+  <g id="half" fill="none" stroke-linecap="round" stroke-dasharray="0 8">
+    <path stroke="#ee4420" stroke-width="8.06" d="M8 -112H25"/>
+    <path stroke="#ee4420" stroke-width="8.01" d="M8 -104H49"/>
+    <path stroke="#ee4420" stroke-width="7.96" d="M8 -96H57"/>
+    <path stroke="#ee4420" stroke-width="7.91" d="M8 -88H73"/>
+    <path stroke="#ee4420" stroke-width="7.86" d="M8 -80H81"/>
+    <path stroke="#ee4420" stroke-width="7.81" d="M8 -72H89"/>
+    <path stroke="#ee4420" stroke-width="7.76" d="M8 -64H89"/>
+    <path stroke="#ee4420" stroke-width="7.71" d="M8 -56H97"/>
+    <path stroke="#ee4420" stroke-width="7.66" d="M8 -48H105"/>
+    <path stroke="#ee4420" stroke-width="7.61" d="M8 -40H105"/>
+    <path stroke="#ee4420" stroke-width="7.56" d="M8 -32H105"/>
+    <path stroke="#ee4420" stroke-width="7.51" d="M8 -24H113"/>
+    <path stroke="#fc5a23" stroke-width="7.46" d="M8 -16H113"/>
+    <path stroke="#fc5a23" stroke-width="7.41" d="M8 -8H113"/>
+    <path stroke="#fc5a23" stroke-width="7.36" d="M8 0H113"/>
+    <path stroke="#fc5a23" stroke-width="7.31" d="M8 8H113"/>
+    <path stroke="#fc5a23" stroke-width="7.26" d="M8 16H113"/>
+    <path stroke="#fc5a23" stroke-width="7.21" d="M8 24H113"/>
+    <path stroke="#fc5a23" stroke-width="7.16" d="M8 32H105"/>
+    <path stroke="#fc5a23" stroke-width="7.11" d="M8 40H105"/>
+    <path stroke="#fc5a23" stroke-width="7.06" d="M8 48H105"/>
+    <path stroke="#fc5a23" stroke-width="7.01" d="M8 56H97"/>
+    <path stroke="#ff7930" stroke-width="6.96" d="M8 64H89"/>
+    <path stroke="#ff7930" stroke-width="6.91" d="M8 72H89"/>
+    <path stroke="#ff7930" stroke-width="6.86" d="M8 80H81"/>
+    <path stroke="#ff7930" stroke-width="6.81" d="M8 88H73"/>
+    <path stroke="#ff7930" stroke-width="6.76" d="M8 96H57"/>
+    <path stroke="#ff7930" stroke-width="6.71" d="M8 104H49"/>
+    <path stroke="#ff7930" stroke-width="6.66" d="M8 112H25"/>
   </g>
   <use xlink:href="#half" transform="scale(-1 1)"/>
 </svg>

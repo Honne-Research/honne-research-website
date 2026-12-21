@@ -55,12 +55,12 @@ const effects = ['feigned impartiality', 'performative favouritism', 'shifting l
       </g>
     </g>
   </svg>
-  <figcaption>
-    <span class="sr-only">AI safety and AI alignment</span>
-    <span class="sr-only">The Audience Effect: {effects.join(', ')}</span>
+  <figcaption class="sr-only">
+    <p>AI safety and AI alignment</p>
+    <p>The Audience Effect: {effects.join(', ')}</p>
     {areas.map(area => (
       <div>
-        <strong class="k">{area.name}</strong>
+        <strong>{area.name}</strong>
         <ul>{area.examples.map(example => <li>{example}</li>)}</ul>
       </div>
     ))}
