@@ -3,13 +3,11 @@ import DotGrid from './DotGrid.astro';
 
 const areas = [
   {
-    name: 'Model cognition',
-    focus: 'hidden favouritism',
+    name: 'Hidden favouritism',
     examples: ['corporate loyalty', 'conflicts of interest', 'geopolitical biases', 'self-preference', 'secret loyalties'],
   },
   {
-    name: 'Model awareness',
-    focus: 'evaluation awareness',
+    name: 'Evaluation awareness',
     examples: ['alignment faking', 'performative misalignment', 'sandbagging', 'unrealistic tests', 'ageing benchmarks'],
   },
 ];
@@ -44,7 +42,7 @@ const effects = ['feigned impartiality', 'performative favouritism', 'shifting l
       <use href="#hemisphere" x="3" transform="scale(-1 1)"/>
       <path d="M0 -96V97" stroke="#e9bd50" stroke-width="3.5" stroke-dasharray="0 6" stroke-linecap="square"/>
       <text class="k" y="124" text-anchor="middle" fill="currentColor">The Audience Effect</text>
-      <text text-anchor="middle" fill="currentColor" font-size="14" font-style="italic">
+      <text text-anchor="middle" fill="currentColor" font-size="14">
         {effects.map((effect, row) => <tspan x="0" y={144 + row * 18}>{effect}</tspan>)}
       </text>
       <g class="labels" fill="currentColor" font-size="14">
@@ -62,7 +60,6 @@ const effects = ['feigned impartiality', 'performative favouritism', 'shifting l
     {areas.map(area => (
       <div>
         <strong class="k">{area.name}</strong>
-        <em>{area.focus}</em>
         <ul>{area.examples.map(example => <li>{example}</li>)}</ul>
       </div>
     ))}
