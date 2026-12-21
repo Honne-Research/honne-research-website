@@ -8,7 +8,7 @@ const landing = path === '/';
 const section = '/' + path.split('/')[1];
 const url = new URL(path, Astro.site).href;
 const image = new URL('/images/og.jpg', Astro.site).href;
-const imageAlt = 'Honne Research and its split-circle logo with blue oak leaves';
+const imageAlt = 'Honne Research and its orange sun made of dots';
 const fullTitle = title ? `${title} · Honne Research` : 'Honne Research';
 const links = [['/manifesto', 'Manifesto'], ['/our-research', 'Our research'], ['/members', 'Members'], ['/contact', 'Contact'], ...(blog ? [['/blog', 'Blog']] : [])];
 ---
@@ -34,9 +34,9 @@ const links = [['/manifesto', 'Manifesto'], ['/our-research', 'Our research'], [
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content={image}>
 <meta name="twitter:image:alt" content={imageAlt}>
-<link rel="icon" href="/favicon.ico?v=oak" sizes="16x16 32x32 48x48">
-<link rel="icon" type="image/png" href="/images/honne-32.png" sizes="32x32">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=oak" sizes="180x180">
+<link rel="icon" href="/favicon.ico?v=sun" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" href="/images/honne-32.png?v=sun" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=sun" sizes="180x180">
 <link rel="sitemap" href="/sitemap-index.xml">
 <script type="speculationrules" is:inline>{"prerender":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
 {jsonLd && <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)} />}
@@ -44,10 +44,10 @@ const links = [['/manifesto', 'Manifesto'], ['/our-research', 'Our research'], [
 <body>
 <header>
 {!landing && <>
-  <a href="/" class="brand"><img src="/images/logo.webp" alt="" width="240" height="240">Honne Research</a>
+  <a href="/" class="brand"><img src="/images/sun.svg" alt="" width="56" height="56">Honne Research</a>
   <input type="checkbox" id="menu" aria-label="Menu">
   <label for="menu" class="burger" aria-hidden="true"><i></i><i></i></label>
-  <script is:inline>{const m=document.getElementById("menu"),c=()=>{m.checked=false};c();addEventListener("pageshow",c);addEventListener("keydown",e=>{if(e.key==="Escape")c()});matchMedia("(max-width:28rem)").addEventListener("change",c)}</script>
+  <script is:inline>{const m=document.getElementById("menu"),c=()=>{m.checked=false};c();addEventListener("pageshow",c);addEventListener("keydown",e=>{if(e.key==="Escape")c()});matchMedia("(max-width:32rem)").addEventListener("change",c)}</script>
 </>}
 <nav>{links.map(([href, label], i) => <a href={href} style={`--i:${i}`} aria-current={section === href ? 'page' : undefined}>{label}</a>)}</nav>
 </header>

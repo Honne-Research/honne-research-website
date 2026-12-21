@@ -49,13 +49,14 @@ function landscape() {
   canvas.style.background = 'none';
   for (let x = -cols; x <= cols; x++) {
     const peaks = mountains(x, cols, rows);
+    const sunColumn = Math.max(2, Math.abs(x));
     for (let y = 0; y < horizon; y++) {
       const h = horizon - y;
       const ridge = peaks.findLastIndex((peak) => h <= peak);
       if (ridge !== -1) {
         const fade = h / peaks[ridge];
         dot(x, y, 0.21 + 0.05 * ridge + 0.16 * fade, ridges[ridge][0]);
-      } else if (x && x * x + (y - sun) ** 2 <= radius ** 2) {
+      } else if (x && sunColumn ** 2 + (y - sun) ** 2 <= radius ** 2) {
         const v = (y - sun) / radius;
         dot(x, y, 0.46 - 0.045 * v, v < -0.2 ? '#ee4420' : v < 0.5 ? '#fc5a23' : '#ff7930');
       }

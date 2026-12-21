@@ -7,4 +7,4 @@ for (let x = half ? spacing : -edge; x <= edge; x += spacing) {
   columns += `M${x} -${y}V${y + 1}`;
 }
 ---
-<path d={columns} stroke-linecap="square" stroke-dasharray={`0 ${spacing}`} {...attributes}/>
+<path d={columns} stroke-linecap="round" stroke-dasharray={`0 ${spacing}`} {...attributes}/>

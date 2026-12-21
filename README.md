@@ -2,17 +2,17 @@
 
 The site is built with [Astro](https://astro.build) and published to https://honneresearch.com by GitHub Actions on every push to `main`.
 
-- `src/pages/index.astro` Home and mission statement
+- `src/pages/index.astro` Home and section links
 - `src/figures/landscape.js` Home illustration and ripples
 - `src/pages/our-research.astro` Research areas and the diagram in `src/figures/Hierarchy.astro`
-- `src/pages/manifesto.astro` Manifesto
+- `src/pages/manifesto.astro` Mission and manifesto
 - `src/pages/members.astro` Members and supporters
 - `src/pages/contact.astro` Contact
 - `src/pages/404.astro` Page not found
 - `src/pages/blog/` Blog, turned off for now
 - `src/layouts/Base.astro` shared metadata and navigation, plus the footer on internal pages
 - `src/styles/style.css`
-- `src/site.js` switch for the blog
+- `src/site.js` mission statement and blog switch
 - `posts/` one Markdown file per post
 - `public/` files copied as they are: images, `CNAME`, `robots.txt`
 
@@ -55,5 +55,7 @@ In `src/site.js` change `blog = false` to `blog = true`. This adds the Blog link
 
 ## Changes
 
-- The home page keeps the mission and section links above a dotted landscape. The split sun echoes the Honne logo. The water ripples briefly on arrival and responds to pointer, touch and keyboard input. Reduced motion keeps the scene still. Without JavaScript, the logo appears in its place.
+- The mission now opens the Manifesto so the home page shows only the section links and the landscape. The first paragraph also supplies the home page description.
+- The [split sun](public/images/sun.svg), ivory paper and dotted blue [ridges](public/images/ridges.svg) tie the internal pages to the home page. The tab icons and sharing preview use the same sun.
+- The sun uses at least two dots on each side of its central gap to keep its edge smooth across screen sizes. The water ripples briefly on arrival and responds to pointer, touch and keyboard input. Reduced motion keeps the scene still. Without JavaScript, the logo appears in its place.
 - The site serves [Newsreader](https://fonts.google.com/specimen/Newsreader) locally so the home page can display its text and diagrams even when Google Fonts is blocked. The regular and italic Latin variable fonts and their [licence](public/fonts/OFL.txt) are in `public/fonts/`.

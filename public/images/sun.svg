@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-85 -85 170 170">
+  <g id="half" fill="none" stroke-linecap="round" stroke-dasharray="0 10">
+    <path stroke="#ee4420" stroke-width="9.4" d="M10 -80H21M10 -70H41M10 -60H51M10 -50H61M10 -40H71M10 -30H71M10 -20H81"/>
+    <path stroke="#fc5a23" stroke-width="8.8" d="M10 -10H81M10 0H81M10 10H81M10 20H81M10 30H71M10 40H71"/>
+    <path stroke="#ff7930" stroke-width="8.2" d="M10 50H61M10 60H51M10 70H41M10 80H21"/>
+  </g>
+  <use xlink:href="#half" transform="scale(-1 1)"/>
+</svg>
