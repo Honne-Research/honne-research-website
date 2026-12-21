@@ -21,11 +21,11 @@ nav [aria-current]{text-decoration:none;background:url("/images/brush.svg") bott
   #menu:checked~.burger i{transform:translateY(4.5px) rotate(45deg)}
   #menu:checked~.burger i+i{transform:translateY(-4.5px) rotate(-45deg)}
   #menu:focus-visible~.burger{outline:2px solid;outline-offset:-4px;border-radius:.4rem}
-  nav{position:fixed;inset:0;flex-flow:column;justify-content:center;align-items:flex-start;gap:0;padding-inline:clamp(1.5rem,8vw,3rem);background:#26324d;color:#fffdfa;font-size:1.6em;opacity:0;visibility:hidden;transition:opacity .4s ease,visibility .4s}
-  nav a{padding-block:.55rem;opacity:0;transform:translateY(.6rem);transition:opacity .3s ease,transform .3s ease}
+  #menu~nav{position:fixed;inset:0;flex-flow:column;justify-content:center;align-items:flex-start;gap:0;padding-inline:clamp(1.5rem,8vw,3rem);background:#26324d;color:#fffdfa;font-size:1.6em;opacity:0;visibility:hidden;transition:opacity .4s ease,visibility .4s}
+  #menu~nav a{padding-block:.55rem;opacity:0;transform:translateY(.6rem);transition:opacity .3s ease,transform .3s ease}
   nav [aria-current]{background:none;padding:.55rem 0;margin:0;text-decoration:underline;text-decoration-thickness:1px}
-  :checked~nav{opacity:1;visibility:visible}
-  :checked~nav a{opacity:1;transform:none;transition:opacity .45s ease calc(.1s + var(--i)*.06s),transform .55s cubic-bezier(.2,.7,.2,1) calc(.1s + var(--i)*.06s)}
+  #menu:checked~nav{opacity:1;visibility:visible}
+  #menu:checked~nav a{opacity:1;transform:none;transition:opacity .45s ease calc(.1s + var(--i)*.06s),transform .55s cubic-bezier(.2,.7,.2,1) calc(.1s + var(--i)*.06s)}
   html:has(#menu:checked){overflow:hidden}
   small{width:100%}
 }

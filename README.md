@@ -2,14 +2,15 @@
 
 The site is built with [Astro](https://astro.build) and published to https://honneresearch.com by GitHub Actions on every push to `main`.
 
-- `src/pages/index.astro` Home
-- `src/figures/` Home diagrams. Edit the areas in `Hierarchy.astro` and the steps in `Roadmap.astro`. Both diagrams use `DotGrid.astro` to draw the dots at build time.
+- `src/pages/index.astro` Home and mission statement
+- `src/figures/landscape.js` Home illustration and ripples
+- `src/pages/our-research.astro` Research areas and the diagram in `src/figures/Hierarchy.astro`
 - `src/pages/manifesto.astro` Manifesto
 - `src/pages/members.astro` Members and supporters
 - `src/pages/contact.astro` Contact
 - `src/pages/404.astro` Page not found
 - `src/pages/blog/` Blog, turned off for now
-- `src/layouts/Base.astro` head, menu and footer shared by every page
+- `src/layouts/Base.astro` shared metadata and navigation, plus the footer on internal pages
 - `src/styles/style.css`
 - `src/site.js` switch for the blog
 - `posts/` one Markdown file per post
@@ -54,4 +55,5 @@ In `src/site.js` change `blog = false` to `blog = true`. This adds the Blog link
 
 ## Changes
 
+- The home page keeps the mission and section links above a dotted landscape. The split sun echoes the Honne logo. The water ripples briefly on arrival and responds to pointer, touch and keyboard input. Reduced motion keeps the scene still. Without JavaScript, the logo appears in its place.
 - The site serves [Newsreader](https://fonts.google.com/specimen/Newsreader) locally so the home page can display its text and diagrams even when Google Fonts is blocked. The regular and italic Latin variable fonts and their [licence](public/fonts/OFL.txt) are in `public/fonts/`.

@@ -4,6 +4,7 @@ import { blog } from '../site.js';
 
 const { title, description, type = 'website', jsonLd, noindex = false } = Astro.props;
 const path = Astro.url.pathname.replace(/\.html$/, '').replace(/\/index$|\/$/, '') || '/';
+const landing = path === '/';
 const section = '/' + path.split('/')[1];
 const url = new URL(path, Astro.site).href;
 const image = new URL('/images/og.jpg', Astro.site).href;
@@ -12,7 +13,7 @@ const fullTitle = title ? `${title} · Honne Research` : 'Honne Research';
 const links = [['/manifesto', 'Manifesto'], ['/our-research', 'Our research'], ['/members', 'Members'], ['/contact', 'Contact'], ...(blog ? [['/blog', 'Blog']] : [])];
 ---
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class:list={{ landing }}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -41,10 +42,18 @@ const links = [['/manifesto', 'Manifesto'], ['/our-research', 'Our research'], [
 {jsonLd && <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)} />}
 </head>
 <body>
-<header><a href="/" class="brand"><img src="/images/logo.webp" alt="" width="240" height="240">Honne Research</a><input type="checkbox" id="menu" aria-label="Menu"><label for="menu" class="burger" aria-hidden="true"><i></i><i></i></label><script is:inline>{const m=document.getElementById("menu"),c=()=>{m.checked=false};c();addEventListener("pageshow",c);addEventListener("keydown",e=>{if(e.key==="Escape")c()});matchMedia("(max-width:28rem)").addEventListener("change",c)}</script><nav>{links.map(([href, label], i) => <a href={href} style={`--i:${i}`} aria-current={section === href ? 'page' : undefined}>{label}</a>)}</nav></header>
+<header>
+{!landing && <>
+  <a href="/" class="brand"><img src="/images/logo.webp" alt="" width="240" height="240">Honne Research</a>
+  <input type="checkbox" id="menu" aria-label="Menu">
+  <label for="menu" class="burger" aria-hidden="true"><i></i><i></i></label>
+  <script is:inline>{const m=document.getElementById("menu"),c=()=>{m.checked=false};c();addEventListener("pageshow",c);addEventListener("keydown",e=>{if(e.key==="Escape")c()});matchMedia("(max-width:28rem)").addEventListener("change",c)}</script>
+</>}
+<nav>{links.map(([href, label], i) => <a href={href} style={`--i:${i}`} aria-current={section === href ? 'page' : undefined}>{label}</a>)}</nav>
+</header>
 <main>
 <slot />
 </main>
-<footer>© Honne Research</footer>
+{!landing && <footer>© Honne Research</footer>}
 </body>
 </html>
