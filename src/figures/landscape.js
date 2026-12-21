@@ -35,12 +35,10 @@ function dot(x, y, radius, colour) {
 
 function landscape() {
   const { clientWidth: width, clientHeight: height } = canvas;
-  const sceneHeight = canvas.parentElement.clientHeight;
   const scale = Math.min(2, devicePixelRatio);
-  const step = Math.max(3, width / 235, sceneHeight / 158);
+  const step = Math.max(3, width / 235, height / 158);
   const cols = Math.ceil(width / step / 2);
-  const rows = sceneHeight / step;
-  const bottom = height / step;
+  const rows = height / step;
   const horizon = Math.round(rows * 0.54);
   const radius = Math.min(rows * 0.2, cols * 0.48);
   const sun = horizon - radius - rows * 0.12;
@@ -63,9 +61,9 @@ function landscape() {
         dot(x, y, 0.46 - 0.045 * v, v < -0.2 ? '#ee4420' : v < 0.5 ? '#fc5a23' : '#ff7930');
       }
     }
-    for (let y = horizon; y < bottom + 1; y++) {
+    for (let y = horizon; y < rows + 1; y++) {
       const d = y - horizon;
-      const v = Math.min(1, d / (rows - horizon));
+      const v = d / (rows - horizon);
       const w = Math.sin(x * 0.22 + 60 * noise(y)) + 0.55 * Math.cos(x * 0.4 + y * 18);
       const amplitude = 0.5 + noise(y + 72);
       const depth = d + w * (1 + d * 0.28);
@@ -82,7 +80,7 @@ function landscape() {
   }
 
   return (time, origin, strength) => {
-    ctx.clearRect(-cols, horizon - 0.5, 2 * cols, bottom);
+    ctx.clearRect(-cols, horizon - 0.5, 2 * cols, rows);
     for (const [x, y, r, colour] of water) {
       const distance = Math.sqrt((x - origin * cols) ** 2 + (3 * (y - horizon)) ** 2);
       const wave = Math.sin(distance * 0.3 - time * 4) + 0.5 * Math.sin(0.13 * x + 1.7 * y - time * 2);
