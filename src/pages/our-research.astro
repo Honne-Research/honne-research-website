@@ -1,8 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import Hierarchy from '../figures/Hierarchy.astro';
+import { research } from '../site.js';
 ---
-<Base title="Our research" description="We study hidden favouritism and evaluation awareness in AI models. We ask how a model’s preferences change when it thinks someone is watching.">
+<Base title="Our research" description={research}>
 <article class="home">
 <section><h1>Our research</h1>
 <p>We reveal whose interests AI models claim to serve and who actually benefits from their decisions. We investigate the causes of hidden favouritism to find ways to detect and reduce it.</p>

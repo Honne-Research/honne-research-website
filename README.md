@@ -13,7 +13,7 @@ The site is built with [Astro](https://astro.build) and published to https://hon
 - `src/layouts/Base.astro` shared metadata and navigation, plus the footer on internal pages
 - `src/previews/` 1200 × 630 PNG images for sharing links. Match the file name to the page slug, e.g. `manifesto.png`. Pages without their own image use `home.png`.
 - `src/styles/style.css`
-- `src/site.js` mission statement and blog switch
+- `src/site.js` mission statement, research summary and blog switch
 - `posts/` one Markdown file per post
 - `public/` files copied as they are: images, `CNAME`, `robots.txt`
 
@@ -56,6 +56,7 @@ In `src/site.js` change `blog = false` to `blog = true`. This adds the Blog link
 
 ## Changes
 
+- The mission connects human control to whose interests AI decisions serve. The Manifesto now introduces hidden favouritism and evaluation awareness together and closes with the goal of honesty by design.
 - Each section has its own sharing image with the home page landscape. Astro gives updated images new URLs. The original `/images/og.jpg` address still serves the landscape for older links. The small tab icons use the split sun alone so the central gap stays visible at 16 pixels.
 - The mission now opens the Manifesto so the home page shows only the section links and the landscape. The first paragraph also supplies the home page description.
 - The [split sun](public/images/sun.svg), ivory paper and dotted blue [ridges](public/images/ridges.svg) tie the internal pages to the home page. The tab icons and sharing preview use the same sun.

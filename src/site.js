@@ -3,4 +3,7 @@
 export const blog = false;
 
 export const mission =
-  'Honne Research is an independent AI safety lab. Our mission is to keep people in control of the decisions they delegate to AI.';
+  'Honne Research is an independent AI safety lab. Our mission is to keep people in control of AI by uncovering who really benefits from its decisions.';
+
+export const research =
+  'We develop methods to detect and mitigate hidden favouritism in AI models and measure how evaluation awareness affects it.';
