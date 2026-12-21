@@ -56,7 +56,7 @@ header{align-items:center}
 .roadmap strong{display:block;margin:.5rem 0 .25rem}
 .roadmap span{display:block;font-size:.875rem;line-height:1.35}
 @media(min-width:40rem){
-  .hierarchy ul{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  .hierarchy figcaption{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
   .roadmap span{width:max-content;position:relative;left:50%;transform:translateX(-50%)}
 }
 @media(width < 40rem){
