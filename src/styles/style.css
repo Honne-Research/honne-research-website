@@ -66,7 +66,7 @@ header{align-items:center}
   .hierarchy figcaption{gap:0 .75rem;font-size:clamp(.8rem,3.55vw,.95rem);margin-top:.75rem}
   .hierarchy figcaption div{display:grid;grid-template-rows:subgrid;grid-row:span 6}
   .hierarchy ul{display:grid;grid-template-rows:subgrid;grid-row:span 5;align-items:center}
-  .hierarchy figcaption .k{font-size:clamp(.68rem,3vw,.8125rem);letter-spacing:.065em}
+  .hierarchy figcaption .k{font-size:clamp(.6rem,2.7vw,.8125rem);letter-spacing:.05em;white-space:nowrap}
   .areas{grid-template-columns:1fr}
   .roadmap{grid-template-columns:1fr;gap:1rem;text-align:left;width:fit-content;margin-inline:auto}
   .roadmap li{display:grid;grid-template-columns:68px 1fr;gap:1.25rem;align-items:center}
