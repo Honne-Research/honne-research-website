@@ -11,6 +11,7 @@ The site is built with [Astro](https://astro.build) and published to https://hon
 - `src/pages/404.astro` Page not found
 - `src/pages/blog/` Blog, turned off for now
 - `src/layouts/Base.astro` shared metadata and navigation, plus the footer on internal pages
+- `src/previews/` 1200 × 630 PNG images for sharing links. Match the file name to the page slug, e.g. `manifesto.png`. Pages without their own image use `home.png`.
 - `src/styles/style.css`
 - `src/site.js` mission statement and blog switch
 - `posts/` one Markdown file per post
@@ -55,6 +56,7 @@ In `src/site.js` change `blog = false` to `blog = true`. This adds the Blog link
 
 ## Changes
 
+- Each section has its own sharing image with the home page landscape. Astro gives updated images new URLs. The original `/images/og.jpg` address still serves the landscape for older links. The small tab icons use the split sun alone so the central gap stays visible at 16 pixels.
 - The mission now opens the Manifesto so the home page shows only the section links and the landscape. The first paragraph also supplies the home page description.
 - The [split sun](public/images/sun.svg), ivory paper and dotted blue [ridges](public/images/ridges.svg) tie the internal pages to the home page. The tab icons and sharing preview use the same sun.
 - The sun uses at least two dots on each side of its central gap to keep its edge smooth across screen sizes. The water ripples briefly on arrival and responds to pointer, touch and keyboard input. Reduced motion keeps the scene still. Without JavaScript, the logo appears in its place.

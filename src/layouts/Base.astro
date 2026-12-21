@@ -7,8 +7,10 @@ const path = Astro.url.pathname.replace(/\.html$/, '').replace(/\/index$|\/$/, '
 const landing = path === '/';
 const section = '/' + path.split('/')[1];
 const url = new URL(path, Astro.site).href;
-const image = new URL('/images/og.jpg', Astro.site).href;
-const imageAlt = 'Honne Research and its orange sun made of dots';
+const previews = import.meta.glob('../previews/*.png', { eager: true, query: '?url', import: 'default' });
+const preview = previews[`../previews${path}.png`];
+const image = new URL(preview ?? previews['../previews/home.png'], Astro.site).href;
+const imageAlt = `Honne Research${preview ? ' · ' + title : ''} above a dotted orange sun, blue mountains and water`;
 const fullTitle = title ? `${title} · Honne Research` : 'Honne Research';
 const links = [['/manifesto', 'Manifesto'], ['/our-research', 'Our research'], ['/members', 'Members'], ['/contact', 'Contact'], ...(blog ? [['/blog', 'Blog']] : [])];
 ---
@@ -28,15 +30,16 @@ const links = [['/manifesto', 'Manifesto'], ['/our-research', 'Our research'], [
 <meta property="og:url" content={url}>
 <meta property="og:image" content={image}>
 <meta property="og:image:alt" content={imageAlt}>
-<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content={image}>
 <meta name="twitter:image:alt" content={imageAlt}>
-<link rel="icon" href="/favicon.ico?v=sun" sizes="16x16 32x32 48x48">
-<link rel="icon" type="image/png" href="/images/honne-32.png?v=sun" sizes="32x32">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=sun" sizes="180x180">
+<link rel="icon" href="/favicon.ico?v=dots" sizes="16x16 32x32 48x48 64x64">
+<link rel="icon" type="image/png" href="/images/honne-32.png?v=dots" sizes="32x32">
+<link rel="icon" type="image/png" href="/images/favicon.png?v=dots" sizes="512x512">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=dots" sizes="180x180">
 <link rel="sitemap" href="/sitemap-index.xml">
 <script type="speculationrules" is:inline>{"prerender":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
 {jsonLd && <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)} />}
