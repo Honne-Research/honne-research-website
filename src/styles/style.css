@@ -38,7 +38,7 @@ nav [aria-current]{background:radial-gradient(circle,#fc5a23 1.65px,transparent 
 }
 @media(prefers-reduced-motion:reduce){nav,nav a,.burger,.burger i{transition:none!important}}
 main{flex:1;width:min(90%,42rem);margin-inline:auto;display:grid;gap:2rem;align-content:start;padding-block:.5rem clamp(1.5rem,4vw,3rem)}
-.landing main{display:flex;flex-direction:column;width:100%;padding:0;gap:0}
+.landing main{position:relative;min-height:15rem;width:100%;padding:0}
 main a,summary{color:var(--blue)}
 main a:is(:focus-visible,:hover),summary:hover{color:var(--orange)}
 .mission{display:grid;gap:.8rem;text-align:center;text-wrap:balance}
