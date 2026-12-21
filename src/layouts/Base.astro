@@ -9,7 +9,7 @@ const url = new URL(path, Astro.site).href;
 const image = new URL('/images/og.jpg', Astro.site).href;
 const imageAlt = 'Honne Research and its split-circle logo with blue oak leaves';
 const fullTitle = title ? `${title} · Honne Research` : 'Honne Research';
-const links = [['/areas-of-work', 'Areas of work'], ['/manifesto', 'Manifesto'], ['/members', 'Members'], ['/contact', 'Contact'], ...(blog ? [['/blog', 'Blog']] : [])];
+const links = [['/manifesto', 'Manifesto'], ['/areas-of-work', 'Areas of work'], ['/members', 'Members'], ['/contact', 'Contact'], ...(blog ? [['/blog', 'Blog']] : [])];
 ---
 <!DOCTYPE html>
 <html lang="en">
