@@ -13,9 +13,10 @@ const areas = [
     examples: ['alignment faking', 'performative misalignment', 'sandbagging', 'unrealistic tests', 'ageing benchmarks'],
   },
 ];
+const effects = ['feigned impartiality', 'performative favouritism', 'shifting loyalties'];
 ---
 <figure class="hierarchy">
-  <svg viewBox="-216 0 432 344" aria-hidden="true" fill="none">
+  <svg viewBox="-216 0 432 402" aria-hidden="true" fill="none">
     <defs>
       <linearGradient id="depth" gradientUnits="userSpaceOnUse" x1="6" x2="96">
         <stop stop-color="#34508f"/>
@@ -43,6 +44,9 @@ const areas = [
       <use href="#hemisphere" x="3" transform="scale(-1 1)"/>
       <path d="M0 -96V97" stroke="#e9bd50" stroke-width="3.5" stroke-dasharray="0 6" stroke-linecap="square"/>
       <text class="k" y="124" text-anchor="middle" fill="currentColor">The Audience Effect</text>
+      <text text-anchor="middle" fill="currentColor" font-size="14" font-style="italic">
+        {effects.map((effect, row) => <tspan x="0" y={144 + row * 18}>{effect}</tspan>)}
+      </text>
       <g class="labels" fill="currentColor" font-size="14">
         <use href="#leaders"/>
         <use href="#leaders" transform="scale(-1 1)"/>
@@ -54,7 +58,7 @@ const areas = [
   </svg>
   <figcaption>
     <span class="sr-only">AI safety and AI alignment</span>
-    <span class="sr-only">The Audience Effect</span>
+    <span class="sr-only">The Audience Effect: {effects.join(', ')}</span>
     {areas.map(area => (
       <div>
         <strong class="k">{area.name}</strong>
