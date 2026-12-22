@@ -58,7 +58,7 @@ In `src/site.js` change `blog = false` to `blog = true`. This adds the Blog link
 
 - The header logo now uses 29 rows of dots sampled from the home page sun. The sharing images and larger icons use a denser grid. The 16-pixel icon keeps its wider spacing so the central gap stays clear.
 - Below 40rem, the research diagram shows the central graphic and the three Audience Effect examples. The full lists remain in the screen reader caption at every width.
-- The mission connects human control to whose interests AI decisions serve. The Manifesto now introduces hidden favouritism and evaluation awareness together and closes with the goal of honesty by design.
+- The mission connects human control to whose interests AI decisions serve. The Manifesto introduces hidden favouritism and evaluation awareness together and closes with the goal of honesty by design. A separate note in italics explains the lab’s name.
 - Each section has its own sharing image with the home page landscape. Astro gives updated images new URLs. The original `/images/og.jpg` address still serves the landscape for older links. The small tab icons use the split sun alone so the central gap stays visible at 16 pixels.
 - The mission stands alone above the Manifesto heading. The opening paragraph introduces the lab in blue and links each research term to its explanation in Our research. The home page description combines the lab introduction and the mission.
 - The [split sun](public/images/sun.svg), ivory paper and dotted blue [ridges](public/images/ridges.svg) tie the internal pages to the home page. The tab icons and sharing preview use the same sun.
