@@ -3,11 +3,9 @@ import Base from '../layouts/Base.astro';
 import { mission, research } from '../site.js';
 ---
 <Base title="Manifesto" description="Why hidden favouritism can escape detection when AI models recognise a test, and how Honne Research aims to keep people in control.">
-<div class="mission">
-  <p>{mission}</p>
-  <p>{research} We call this interaction the <a href="/our-research#audience-effect">Audience Effect</a>.</p>
-</div>
+<p class="mission">{mission}</p>
 <article class="prose manifesto"><h1>Manifesto</h1>
+<p>{research} We call this interaction the <a href="/our-research#audience-effect">Audience Effect</a>.</p>
 <p>An AI model may appear impartial during a test yet favour one side when it thinks no one is watching.</p>
 <p>To detect hidden favouritism, we check whether a model judges the same case differently when only the identities of those involved change. It might favour its creator (corporate loyalty), a sponsor (conflicts of interest), a country (geopolitical biases), its own outputs (self-preference) or an actor it was deliberately trained to serve (secret loyalty).</p>
 <p>Evaluation awareness is a model’s ability to recognise when it is being tested. We measure how much its favouritism changes when it believes nobody is evaluating it.</p>
@@ -46,5 +44,5 @@ import { mission, research } from '../site.js';
 <li id="r25">California Legislature (2025). Senate Bill 53, Transparency in Frontier Artificial Intelligence Act. Chapter 138, Statutes of 2025. <a href="https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53">leginfo.legislature.ca.gov</a>.</li>
 </ol></details>
 </article>
-<script is:inline>document.querySelectorAll(".prose>p a").forEach(a=>a.onclick=()=>document.querySelector("details").open=true)</script>
+<script is:inline>document.querySelectorAll('.prose>p a[href^="#r"]').forEach(a=>a.onclick=()=>document.querySelector("details").open=true)</script>
 </Base>

@@ -41,9 +41,8 @@ main{flex:1;width:min(90%,42rem);margin-inline:auto;display:grid;gap:2rem;align-
 .landing main{display:flex;flex-direction:column;width:100%;padding:0;gap:0}
 main a,summary{color:var(--blue)}
 main a:is(:focus-visible,:hover),summary:hover{color:var(--orange)}
-.mission{display:grid;gap:.8rem;text-align:center;text-wrap:balance}
-.mission p:first-child{font-size:clamp(1.3rem,1.05rem + .65vw,1.65rem);line-height:1.35;color:#102e6c}
-.mission a{text-decoration:underline dotted #fc5a23;text-underline-offset:.22em}
+.mission{text-align:center;text-wrap:balance;font-size:clamp(1.3rem,1.05rem + .65vw,1.65rem);line-height:1.35;color:#102e6c}
+.manifesto>p:first-of-type a{text-decoration:underline dotted #fc5a23;text-underline-offset:.22em}
 h1,h2{font-weight:600;font-size:1.2em;line-height:1.2;color:#102e6c}
 h1{font-size:1.55em}
 .sr-only{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
