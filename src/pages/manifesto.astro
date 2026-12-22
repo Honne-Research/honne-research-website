@@ -1,11 +1,16 @@
 ---
 import Base from '../layouts/Base.astro';
 import { mission, research } from '../site.js';
+
+const opening = `${research} We call this interaction the Audience Effect.`;
+const parts = opening.split(/(hidden favouritism|evaluation awareness|Audience Effect)/);
 ---
 <Base title="Manifesto" description="Why hidden favouritism can escape detection when AI models recognise a test, and how Honne Research aims to keep people in control.">
 <p class="mission">{mission}</p>
 <article class="prose manifesto"><h1>Manifesto</h1>
-<p>{research} We call this interaction the <a href="/our-research#audience-effect">Audience Effect</a>.</p>
+<p>{parts.map((text, index) => index % 2
+  ? <a href={`/our-research#${text.toLowerCase().replace(' ', '-')}`}>{text}</a>
+  : text)}</p>
 <p>An AI model may appear impartial during a test yet favour one side when it thinks no one is watching.</p>
 <p>To detect hidden favouritism, we check whether a model judges the same case differently when only the identities of those involved change. It might favour its creator (corporate loyalty), a sponsor (conflicts of interest), a country (geopolitical biases), its own outputs (self-preference) or an actor it was deliberately trained to serve (secret loyalty).</p>
 <p>Evaluation awareness is a model’s ability to recognise when it is being tested. We measure how much its favouritism changes when it believes nobody is evaluating it.</p>

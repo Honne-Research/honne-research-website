@@ -42,7 +42,10 @@ main{flex:1;width:min(90%,42rem);margin-inline:auto;display:grid;gap:2rem;align-
 main a,summary{color:var(--blue)}
 main a:is(:focus-visible,:hover),summary:hover{color:var(--orange)}
 .mission{text-align:center;text-wrap:balance;font-size:clamp(1.3rem,1.05rem + .65vw,1.65rem);line-height:1.35;color:#102e6c}
-.manifesto>p:first-of-type a{text-decoration:underline dotted #fc5a23;text-underline-offset:.22em}
+.manifesto>p:first-of-type{text-align:left;text-wrap:pretty;hyphens:manual}
+.manifesto>p:first-of-type a{display:inline-block}
+.manifesto>p:first-of-type a,.home p:target>strong{text-decoration:underline dotted #fc5a23 1px;text-underline-offset:.22em}
+.home p:target>strong{color:var(--orange)}
 h1,h2{font-weight:600;font-size:1.2em;line-height:1.2;color:#102e6c}
 h1{font-size:1.55em}
 .sr-only{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
