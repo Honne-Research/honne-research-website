@@ -2,11 +2,12 @@
 import Base from '../layouts/Base.astro';
 import { labIntro, mission, research } from '../site.js';
 
+const pause = mission.indexOf(',') + 1;
 const opening = `${research} We call this interaction the Audience Effect.`;
 const parts = opening.split(/(hidden favouritism|evaluation awareness|Audience Effect)/);
 ---
 <Base title="Manifesto" description="Why hidden favouritism can escape detection when AI models recognise a test, and how Honne Research aims to keep people in control.">
-<p class="mission">{mission}</p>
+<p class="mission"><span>{mission.slice(0, pause)}</span>{mission.slice(pause)}</p>
 <article class="prose manifesto"><h1>Manifesto</h1>
 <p><span class="lab-intro">{labIntro}</span> {parts.map((text, index) => index % 2
   ? <a href={`/our-research#${text.toLowerCase().replace(' ', '-')}`}>{text}</a>

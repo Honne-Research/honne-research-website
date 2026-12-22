@@ -1,5 +1,6 @@
 @font-face{font-family:Newsreader;src:url("/fonts/newsreader-latin-normal.woff2") format("woff2");font-weight:200 800;font-display:swap}
 @font-face{font-family:Newsreader;src:url("/fonts/newsreader-latin-italic.woff2") format("woff2");font-weight:200 800;font-style:italic;font-display:swap}
+@font-face{font-family:"PT Mono";src:url("/fonts/pt-mono-latin-normal.woff2") format("woff2");font-display:swap}
 *{box-sizing:border-box;margin:0}
 html{--paper:#fffdf6;--ink:#26324d;--blue:#153c8c;--orange:#b83917;min-height:100%;background:url("/images/grain.svg"),var(--paper);color:var(--ink);scrollbar-gutter:stable;scroll-behavior:smooth;scroll-padding-top:1rem}
 html.landing{scrollbar-gutter:auto}
@@ -41,7 +42,8 @@ main{flex:1;width:min(90%,42rem);margin-inline:auto;display:grid;gap:2rem;align-
 .landing main{display:flex;flex-direction:column;width:100%;padding:0;gap:0}
 main a,summary{color:var(--blue)}
 main a:is(:focus-visible,:hover),summary:hover{color:var(--orange)}
-.mission{text-align:center;text-wrap:balance;font-size:clamp(1.3rem,1.05rem + .65vw,1.65rem);line-height:1.35;color:#102e6c}
+.mission{text-align:center;text-wrap:balance;font-size:clamp(1.2rem,5.2vw,1.75rem);line-height:1.35;color:#102e6c}
+.mission span{display:block;font:.73em/1.5 "PT Mono",monospace;margin-bottom:.3em}
 .lab-intro{color:#2855a2}
 .manifesto>p:first-of-type a{display:inline-block}
 .manifesto>p:first-of-type a,.home p:target>strong{text-decoration:underline dotted #fc5a23 1px;text-underline-offset:.22em}
