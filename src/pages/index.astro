@@ -1,7 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
-import { mission } from '../site.js';
+import { labIntro, mission } from '../site.js';
 
+const description = `${labIntro} ${mission}`;
 const jsonLd = [
   {
     '@context': 'https://schema.org',
@@ -10,7 +11,7 @@ const jsonLd = [
     name: 'Honne Research',
     url: 'https://honneresearch.com/',
     logo: 'https://honneresearch.com/images/favicon.png',
-    description: mission,
+    description,
   },
   {
     '@context': 'https://schema.org',
@@ -21,7 +22,7 @@ const jsonLd = [
   },
 ];
 ---
-<Base description={mission} jsonLd={jsonLd}>
+<Base description={description} jsonLd={jsonLd}>
   <h1 class="sr-only">Honne Research</h1>
   <canvas aria-hidden="true"></canvas>
   <script src="../figures/landscape.js"></script>
